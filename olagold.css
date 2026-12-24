@@ -39,7 +39,6 @@
 .dev-m .og-footlogo{flex-direction:column;align-items:flex-start;gap:18px}.dev-m .og-fm{height:120px}
 .og-wait *{animation-play-state:paused!important}
 .wordmark.og-foot{height:150px}.dev-m .wordmark.og-foot{height:84px}
-.dev-m .coin3d.og-hero[style]{top:-92px!important;left:-10px!important}
 @media (max-width:359px){.dev-m .pubnav{gap:4px}.dev-m .og-m{height:32px}.dev-m .og-w{height:18px}.dev-m .wordmark.og-foot{height:72px}.app .pubnav .brand{gap:6px}}
 @media (min-width:900px) and (max-width:1199px){.dev-d .og-hero{--coin-size:130px!important;left:-70px!important;top:-40px!important}}
 /* buy panel in the hero phone */
@@ -58,6 +57,17 @@
 .og-buy button:focus-visible,.og-buy a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 .app .og-now{min-height:52px;font-size:16px}.app .og-now[aria-disabled=true]{opacity:.5}.og-note{text-align:center;min-height:19px}
 .dev-m .og-phone{width:min(330px,100%)}
+/* phones and tablets */
+.verbs,.verbs>span>b{height:1.26em}.verbs>span>b{line-height:1.2}
+@keyframes verbs{0%,16%{transform:translateY(-0.00em)}20%,36%{transform:translateY(-1.26em)}40%,56%{transform:translateY(-2.52em)}60%,76%{transform:translateY(-3.78em)}80%,96%{transform:translateY(-5.04em)}100%{transform:translateY(-6.30em)}}
+.dev-m .wa-label{display:none}
+.dev-m .og-split{gap:28px}.app.dev-m .og-split>.fade{min-height:0!important;margin-top:0}
+@media (max-width:359px){.app.dev-m .og-head h1.display{font-size:38px}}
+@media (min-width:900px) and (max-width:1199px){.dev-d .fab-pill{width:44px;height:44px;padding:0;justify-content:center;font-size:0}.dev-d .wa-label{display:none}}
+.dev-m .og-acts{gap:10px}.dev-m .og-acts .btn{flex:1 1 150px;min-height:48px;white-space:nowrap}
+.dev-m .footer a{padding:0;min-height:44px;display:flex;align-items:center}.dev-m .footer h4{margin-bottom:2px}
+.dev-m .pubnav .btn,.dev-m .pubnav .brand{min-height:44px}.dev-m .og-buy .seg,.dev-m .seg.block{min-height:44px}.app.dev-m .og-ranges button{height:44px}.app.dev-m .og-quick .chip,.app.dev-m .og-swap{min-height:44px}
+@media (min-width:700px){.dev-m .og-split{grid-template-columns:minmax(0,1fr) 330px;grid-template-rows:auto 1fr;column-gap:40px}.dev-m .og-split>.fade{grid-column:2;grid-row:1/3;align-self:start}}
 .og-phone~.float-chip[style*="right: -40px"]{top:-64px!important}.dev-m .og-phone~.float-chip{display:none}
 @media (max-width:359px){.app .og-quick .chip{font-size:12px}}
 @media (min-width:900px) and (max-width:1199px){.og-phone~.float-chip{display:none}.split:has(.og-phone){align-items:flex-start!important}}
