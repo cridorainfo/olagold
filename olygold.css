@@ -23,7 +23,7 @@
 @keyframes og-gap{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.og-gap-G2,.og-gap-S2,.og-draw,.og-mark,.og-letter,.og-tag,.og-glint{animation:none}.og-draw{stroke-dashoffset:0}}
 
-/* olagold on the landing page */
+/* olygold on the landing page */
 .og-pic{display:block;height:100%;width:auto}
 .theme-light .og-on-dark,.theme-dark .og-on-light{display:none}
 .app .pubnav .brand{gap:10px}
